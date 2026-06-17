@@ -2,7 +2,7 @@
   "name": "OSINT Framework",
   "type": "folder",
   "children": [
-    {
+    { 
       "name": "Username",
       "type": "folder",
       "children": [
