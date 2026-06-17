@@ -2062,6 +2062,28 @@
               "deprecated": false
             }
           ]
+},
+            {
+              "name": "Vigilix Engine (R)",
+              "type": "url",
+              "url": "https://engine.vigilix.id",
+              "description": "Real-time passive IPv4 index for Indonesian internet. Search exposed devices by port, protocol, server, favicon hash (Shodan-compatible MMH3), and sector classification (Government, Education, Energy, Telecom, Finance). 1M+ indexed services, continuously updated.",
+              "status": "live",
+              "pricing": "freemium",
+              "bestFor": "Discovering exposed Indonesian internet infrastructure by sector, port, or favicon hash",
+              "input": "Query (port, protocol, server, favicon hash, sector, organization, country)",
+              "output": "IP addresses, open ports, banners, server info, sector classification, favicon hash",
+              "opsec": "passive",
+              "opsecNote": "Passive observation only — no active scanning. Data collected via banner grabbing.",
+              "localInstall": false,
+              "googleDork": false,
+              "registration": true,
+              "editUrl": false,
+              "api": true,
+              "invitationOnly": false,
+              "deprecated": false
+            }
+          ]
         },
         {
           "name": "Certificate Search",
